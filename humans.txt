@@ -1,0 +1,9 @@
+/* ÉQUIPE */
+Fondateur, design et développement : Emmanuel Baguemzanre
+Entreprise : Authentique Dev
+Ville : Bobo-Dioulasso, Burkina Faso
+Contact : authentique.studio.web@gmail.com · +226 65 18 90 25
+
+/* SITE */
+Langue : français
+Technologies : HTML, CSS, JavaScript
